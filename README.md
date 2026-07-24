@@ -6,3 +6,8 @@ Part 1 Core Reflection
 4. What do you hope to build by the end of the 20 weeks?
 5. Reflect on one thing you learned today and one question you still have.
 Python for Data and AI - Learning Journal Output #1
+
+Part 2 — Applied Deep-Dive: Pick an Industry
+• What real problem does AI solve in this industry?
+• What data would a system need to solve it?
+• What could go wrong if the system is biased, wrong, or misused — and who would that affect?
